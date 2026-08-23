@@ -1,4 +1,4 @@
-# unified-crs-eval
+# SCCRS
 
 A unified evaluation framework for conversational recommender systems (CRS)
 based on the iEvaLM multi-turn LLM user-simulation protocol, reproducing and
