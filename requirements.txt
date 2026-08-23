@@ -1,0 +1,6 @@
+openai>=1.30
+nltk>=3.8
+rapidfuzz>=3.5
+rank_bm25>=0.2.2
+numpy>=1.24
+tqdm>=4.65
